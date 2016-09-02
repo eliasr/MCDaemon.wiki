@@ -28,9 +28,36 @@ More than anything its main feature is to provide a limited control of the servi
 ## What are the limitations of MCDaemon
 
 * MCDaemon only allow for *one* server to run at any time (for now). (you can however run multiple MCDaemon instances; consider separating heavy services from light ones to ensure that the host can endure running multiple services).
-* MCDaemon is currently only in english.
-* MCDaemon is 
+* MCDaemon is currently only in English.
+* MCDaemon doesn't have a login module and therefore leaves everything open to any client. Currently security is based on trust. There is neither a logging system.
+* MCDaemon is not ideal for every kind of service, as it only can start, stop and send an input string of 200 characters, a printer/fax service would not be well supported. (you can chance the limit in the source code)
+* MCDaemon needs to be closed and opened to apply the changes to the configuration. The configuration form needs to provide more features.
+* MCDaemon web page must be refreshed to get updates.
 
+Some of these issues will be improved in a near future. The bigger ones that require development of new modules would need an interest from you guys. So feel free to comment and add issues to the project as that would be a motivator for me to improve the project.
+
+### Safty
+
+MCDaemon is not secure! Nor will it try to prevent you from breaking your own machine.
+
+MCDaemon utilizes the command console to start the services. It has an exit command appended, so unless something in a bat script is preventing the program to end, it should end and cannot be abused.
+But if you ask it to run an insecure program, command console itself or a bat with "rm *" it will do so and the host could be exposed to damage or malicious activity.
+
+A few barriers have been set up to reduce potential abuse.
+* In the config the input command line can be enabled or disabled for individual servers.
+* Only 200 characters will be taken as input.
+* The Daemon only returns the webpage, output file or error message to the GET request. It doesn't even read these responses from files.
+
+Keep the following in mind when using MCDaemon:
+* The system is open to anyone unless the port are restricted to only accept certain IP's on the router.
+* The system is naive, when someone starts an inactive server or stops the current, it will do so.
+* There is currently no log system and thereby no way to trace potential abusers.
+* Consider the cons and pros of the input command line before using it. It can be abused to tangle with your services.
+* Without the login module this system requires trust and was developed with that in mind, be sure to have an agreement with the people you allow to use the system to avoid incidents.
+
+### Comments:
+
+Over the next week this wiki will be updated with relevant information. I also intend to develop a login module within long to improve the security and allow for the possibility of restricted usage and hidden services.
 
 
 
