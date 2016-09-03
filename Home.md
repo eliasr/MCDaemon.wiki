@@ -42,7 +42,7 @@ Some of these issues will be improved in a near future. The bigger ones that req
 
 ### Safty
 
-MCDaemon is not secure! Nor will it try to prevent you from breaking your own machine.
+Improper use of MCDaemon could lead to vulnerabilities or damage:
 
 MCDaemon utilizes the command console to start the services. It has an exit command appended, so unless something in a bat script is preventing the program to end, it should end and cannot be abused.
 But if you ask it to run an insecure program, command console itself or a bat with "rm *" it will do so and the host could be exposed to damage or malicious activity.
@@ -54,7 +54,7 @@ A few barriers have been set up to reduce potential abuse.
 
 Keep the following in mind when using MCDaemon:
 * The system is open to anyone unless the port are restricted to only accept certain IP's on the router.
-* The system is naive, when someone starts an inactive server or stops the current, it will do so.
+* The system is naive, when someone starts an inactive server or stops the current service, it will do so.
 * There is currently no log system and thereby no way to trace potential abusers.
 * Consider the cons and pros of the input command line before using it. It can be abused to tangle with your services.
 * Without the login module this system requires trust and was developed with that in mind, be sure to have an agreement with the people you allow to use the system to avoid incidents.
