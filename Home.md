@@ -1,11 +1,15 @@
-Welcome to the MCDaemon wiki!
+Welcome to the My Custom Daemon (MCDaemon) wiki!
 
 Before using MCDaemon, consider reading the section about security.
 
-Glossary:
+**Glossary:**
+
 User / Client = a person who interacts with the daemon though a web browser.
+
 Host = The machine running the Daemon and providing services for the users.
+
 Administrator = Administrator and/or owner of the Host.
+
 Services = Applications that are connected to the internet and can be used by users, (ex: game servers)
 
 # What is MCDaemon?
