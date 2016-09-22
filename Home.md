@@ -62,6 +62,7 @@ Keep the following in mind when using MCDaemon:
 ### Comments:
 
 Over the next week this wiki will be updated with relevant information. I also intend to develop a login module within long to improve the security and allow for the possibility of restricted usage and hidden services.
+Feel free to see my other projects at www.ringhauge.dk 
 
 
 
