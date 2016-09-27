@@ -37,6 +37,7 @@ More than anything its main feature is to provide a limited control of the servi
 * MCDaemon is not ideal for every kind of service, as it only can start, stop and send an input string of 200 characters, a printer/fax service would not be well supported. (you can chance the limit in the source code)
 * MCDaemon needs to be closed and opened to apply the changes to the configuration. The configuration form needs to provide more features.
 * MCDaemon web page must be refreshed to get updates.
+* MCDaemon is currently only for Windows.
 
 Some of these issues will be improved in a near future. The bigger ones that require development of new modules would need an interest from you guys. So feel free to comment and add issues to the project as that would be a motivator for me to improve the project.
 
